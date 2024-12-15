@@ -35,8 +35,8 @@ Follow the wiring shown in the pictures. Beware, the colors don't mean anything 
 - Yellow is Data (+)
 - White is GND
 
-![](cable_usb_zoom.jpg)
-![](cable_jst_zoom.png)
+![cable_usb_zoom](https://github.com/user-attachments/assets/2033f135-bb68-4aad-a02c-ef6f397b45d8)
+![cable_jst_zoom](https://github.com/user-attachments/assets/3c696f0e-4fcb-4ab3-bb34-fc52b2ac6921)
 
 
 ## Motherboard preparation
@@ -46,7 +46,7 @@ Then you will need to get access to the motherboard. Unscrew the bottom plate of
 Once inside, you will need to disconnect all the wires and cables marked in red in the picture below. They will prevent your computer from recognizing the motherboard properly.
 You can leave the screen (in green) plugged in.
 
-![](motherboard_annotated.jpg)
+![motherboard_annotated](https://github.com/user-attachments/assets/85e10021-a5ad-4029-acca-e7466871210e)
 
 You can see the JST / Molex connector in blue and the serial debug connection in pink.
 
@@ -73,19 +73,19 @@ Now that the connection is working properly, you will need to collect and compil
     - **libusb-1.0**
     - **unzip**
 - xrock (https://github.com/xboot/xrock)
-    - Copy of needed: [xrock-master.zip](xrock-master.zip)
+    - Copy of needed: [xrock-master.zip](https://github.com/user-attachments/files/18142065/xrock-master.zip)
     - `git clone https://github.com/xboot/xrock`
     - `cd xrock` or `cd xrock-master`
     - `make`
 - upgrade_tool (https://wiki.luckfox.com/Core3566/#332-linux or )
-    - Copy if needed: [upgrade_tool_v2.17.zip](upgrade_tool_v2.17.zip)
+    - Copy if needed: [upgrade_tool_v2.17.zip](https://github.com/user-attachments/files/18142066/upgrade_tool_v2.17.zip)
     - `unzip upgrade_tool_v2.17.zip`
     - `cd upgrade_tool_v2.17`
     - `chmod +x upgrade_tool`
 - Some rockchip binaries (https://github.com/rockchip-linux/rkbin/tree/master/bin/rv11)
     - Copy if needed:
-        - [rv1106_ddr_924MHz_v1.15.bin](rv1106_ddr_924MHz_v1.15.bin)
-        - [rv1106_usbplug_v1.09.bin](rv1106_usbplug_v1.09.bin)
+        - [rv1106_ddr_924MHz_v1.15.zip](https://github.com/user-attachments/files/18142068/rv1106_ddr_924MHz_v1.15.zip)
+        - [rv1106_usbplug_v1.09.zip](https://github.com/user-attachments/files/18142073/rv1106_usbplug_v1.09.zip)
 
 
 
@@ -216,7 +216,7 @@ I ran the modified script, made sure all the necessary files are present, includ
 
 Then I wrote back the partition to the motherboard, plugged everything back, and it worked!
 
-Here is a copy of the modified script I used: [reset_userdata.sh](reset_userdata.sh)
+Here is a copy of the modified script I used: [reset_userdata.zip](https://github.com/user-attachments/files/18142084/reset_userdata.zip)
 
 ### `useremain` partition
 
