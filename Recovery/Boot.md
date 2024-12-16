@@ -59,8 +59,12 @@ At this point, you should be able to plug your JST / Molex connector to the moth
 Hold the button in orange in the picture and plug the USB connector to your computer.
 
 Now check if the USB device is recognized properly by typing `lsusb`. You should see a Rockchip device with the ID `2207:110c` listed.
-If you don't, retry the connection process a couple of times.
-If it still doesn't work, use `dmesg` to get more information.
+
+Here are a couple of potential issues and solutions:
+- Retry the connection process multiple times, it can be flaky. Wait between each attempt
+- Don't release the SW2 button (in orange) too quickly
+- Depending on your USB-C connector, only one side might work
+- Use `dmesg -w` on your computer to have more information
 
 Please note that some computers will simply refuse to recognize the device. For example, my desktop computer refused no matter what cable or Linux distro I used, but my laptop worked the first time.
 
