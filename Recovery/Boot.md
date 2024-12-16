@@ -218,6 +218,13 @@ I ran the modified script, made sure all the necessary files are present, includ
 - /userdata/app/gk/gkapi, gkcam, gklib and K3SysUi
 - /userdata/app/gk/device.ini
 
+Check that all your machine-specific files are present:
+- **/userdata/app/gk/config/device.ini**
+    - [cloud_prod] and [cloud_global_prod] / mechineCode, deviceUnionId and deviceKey should be filled properly
+- **/userdata/app/gk/config/device_account.json**
+    - deviceId, username and password should be filled properly
+    - deviceId must be the same as **/useremain/dev/device_id**
+
 Then I wrote back the partition to the motherboard, plugged everything back, and it worked!
 
 Here is a copy of the modified script I used: [reset_userdata.zip](https://github.com/user-attachments/files/18142084/reset_userdata.zip)
