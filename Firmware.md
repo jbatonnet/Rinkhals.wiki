@@ -22,7 +22,7 @@ At this point you should have a .swu file, either a stock firmware or a custom o
 Don't worry, you can still re-flash stock firmware and try again.
 Here is the full process to recover from this state:
 
-- Reflash the stock 2.3.3.9 firmware (https://github.com/jbatonnet/Rinkhals/tree/stock-firmwares)
+- Reflash the stock 2.3.3.9 firmware (https://1drv.ms/f/s!Ag-0E4JXrqAlwbwl1zK9Le15gYv0sA?e=0gnkI7)
 - Do a factory reset from the printer touchscreen (Settings > Device information > System restore)
 - Once done, let the printer update itself to 2.3.5.3 or flash the stock 2.3.5.3 firmware
 - Then perform the regular installation described above
