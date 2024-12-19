@@ -194,6 +194,10 @@ $ sudo ./upgrade_tool wl 0x00080e40 0x00100000 output/userdata
 
 ## Restore broken partitions
 
+I uploaded a copy of working partitions to ease the recovery process. It uses 2.3.5.3 firmware and I deleted / changed all the device-specific keys, you will need to provide/restore yours in the files listed below (in the userdata and useremain partitions).
+
+Link to partition backup: https://1drv.ms/f/s!Ag-0E4JXrqAlwbwtxJkvEgvxqJbI4Q?e=vYBveG
+
 ### `userdata` partition
 
 I managed to recover form a deletion of everything in the **userdata** partition. This one contains all the startup scripts for your printer to boot and to start Klipper, the UI, everything.
