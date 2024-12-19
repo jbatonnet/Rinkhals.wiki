@@ -202,7 +202,7 @@ Link to partition backup: https://1drv.ms/f/s!Ag-0E4JXrqAlwbwtxJkvEgvxqJbI4Q?e=v
 
 I managed to recover form a deletion of everything in the **userdata** partition. This one contains all the startup scripts for your printer to boot and to start Klipper, the UI, everything.
 
-I took the last official update package (2.3.5.3 at the time of writing, it's available from here: https://github.com/jbatonnet/Rinkhals/tree/stock-firmwares).
+I took the last official update package (2.3.5.3 at the time of writing, it's available from here: https://1drv.ms/f/s!Ag-0E4JXrqAlwbwl1zK9Le15gYv0sA?e=0gnkI7).
 
 - Unzip the .swu file with this password `U2FsdGVkX19deTfqpXHZnB5GeyQ/dtlbHjkUnwgCi+w=`
 - Extract the **setup.tar.gz** file
