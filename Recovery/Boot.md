@@ -147,31 +147,31 @@ NO  LBA        Size       Name
 Dump all partitions:
 ``` sh
 sudo ./upgrade_tool pl | tee output/partitions.txt
-sudo ./upgrade_tool rl 0x00000000 0x00000040 output/env
-sudo ./upgrade_tool rl 0x00000040 0x00000400 output/idblock
-sudo ./upgrade_tool rl 0x00000440 0x00000400 output/uboot_a
-sudo ./upgrade_tool rl 0x00000840 0x00000400 output/uboot_b
-sudo ./upgrade_tool rl 0x00000c40 0x00000200 output/misc
-sudo ./upgrade_tool rl 0x00000e40 0x00008000 output/boot_a
-sudo ./upgrade_tool rl 0x00008e40 0x00008000 output/boot_b
-sudo ./upgrade_tool rl 0x00010e40 0x00018000 output/system_a
-sudo ./upgrade_tool rl 0x00028e40 0x00018000 output/system_b
-sudo ./upgrade_tool rl 0x00040e40 0x00020000 output/oem_a
-sudo ./upgrade_tool rl 0x00060e40 0x00020000 output/oem_b
-sudo ./upgrade_tool rl 0x00080e40 0x00100000 output/userdata
-sudo ./upgrade_tool rl 0x00180e40 0x00080000 output/ac_lib_a
-sudo ./upgrade_tool rl 0x00200e40 0x00080000 output/ac_lib_b
-sudo ./upgrade_tool rl 0x00280e40 0x00020000 output/ac_app_a
-sudo ./upgrade_tool rl 0x002a0e40 0x00020000 output/ac_app_b
-sudo ./upgrade_tool rl 0x002c0e40 0xffffffff output/useremain
-# The last one is sumping indefinitely, not sure why yet
+sudo ./upgrade_tool rl 0x00000000 0x00000040 output/env.img
+sudo ./upgrade_tool rl 0x00000040 0x00000400 output/idblock.img
+sudo ./upgrade_tool rl 0x00000440 0x00000400 output/uboot_a.img
+sudo ./upgrade_tool rl 0x00000840 0x00000400 output/uboot_b.img
+sudo ./upgrade_tool rl 0x00000c40 0x00000200 output/misc.img
+sudo ./upgrade_tool rl 0x00000e40 0x00008000 output/boot_a.img
+sudo ./upgrade_tool rl 0x00008e40 0x00008000 output/boot_b.img
+sudo ./upgrade_tool rl 0x00010e40 0x00018000 output/system_a.img
+sudo ./upgrade_tool rl 0x00028e40 0x00018000 output/system_b.img
+sudo ./upgrade_tool rl 0x00040e40 0x00020000 output/oem_a.img
+sudo ./upgrade_tool rl 0x00060e40 0x00020000 output/oem_b.img
+sudo ./upgrade_tool rl 0x00080e40 0x00100000 output/userdata.img
+sudo ./upgrade_tool rl 0x00180e40 0x00080000 output/ac_lib_a.img
+sudo ./upgrade_tool rl 0x00200e40 0x00080000 output/ac_lib_b.img
+sudo ./upgrade_tool rl 0x00280e40 0x00020000 output/ac_app_a.img
+sudo ./upgrade_tool rl 0x002a0e40 0x00020000 output/ac_app_b.img
+sudo ./upgrade_tool rl 0x002c0e40 0xffffffff output/useremain.img
+# The last one is dumping indefinitely, not sure why yet
 ```
 
 ### Modify the partitions
 
 Expose the dumped partition as a device, for example with **userdata**:
 ``` sh
-$ sudo losetup --find --show userdata
+$ sudo losetup --find --show output/userdata.img
 /dev/loop0
 ```
 
@@ -188,7 +188,7 @@ At this point, the directory **_userdata** is your partition and you can modify 
 To write a partition back to the motherboard, reuse the offset from the partition list to write the partition at thr right location, for example for **userdata**:
 
 ``` sh
-$ sudo ./upgrade_tool wl 0x00080e40 0x00100000 output/userdata
+$ sudo ./upgrade_tool wl 0x00080e40 0x00100000 output/userdata.img
 ```
 
 
