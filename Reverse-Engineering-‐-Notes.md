@@ -21,17 +21,6 @@ Docker:
 - docker run --rm -it -v .\work:/work -v .\work\bin:/usr/local/bin builder-armv7l
 
 
-To do:
-    x Fork https://github.com/utkabobr/DuckPro-Kobra3
-    x Add double beep after installation
-    x Add Fluidd
-    - Change model back to normal : /useremain/home/ytka/printer_data/config/printer.cfg
-    x Add mjpg-streamer
-    - Add ntp date sync
-    - Show print screen on Moonraker print
-
-
-
 
 Work in progress
 ----------------
