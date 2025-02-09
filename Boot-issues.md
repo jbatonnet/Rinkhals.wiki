@@ -228,6 +228,8 @@ Check that all your machine-specific files are present:
 - **/userdata/app/gk/config/device_account.json**
     - deviceId, username and password should be filled properly
     - deviceId must be the same as **/useremain/dev/device_id**
+- **/useremain/app/gk/cert1** and **/useremain/app/gk/cert3**
+    - Printer-specific certificates
 
 Then I wrote back the partition to the motherboard, plugged everything back, and it worked!
 
