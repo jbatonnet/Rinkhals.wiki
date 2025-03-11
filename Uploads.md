@@ -1,1 +1,1 @@
-Welcome to the Rinkhals wiki!
+-- Ignore this page --
