@@ -20,6 +20,11 @@ The system uses A/B partitions
 * /dev/mmcblk0p16 : ac_app_b
 * /dev/mmcblk0p17 : useremain
 
+## udev rules
+
+In /lib/udev/rules.d:
+- 61-udisk-auto-mount.rules : Rule to autostart /userdata/channel.sh on USB drive mount
+
 ## Kobra startup sequence
 
 * /etc/init.d/rcS : Rockchip init.d startup script
