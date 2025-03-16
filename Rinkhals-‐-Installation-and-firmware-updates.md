@@ -1,5 +1,6 @@
+Check this page to better understand what is Rinkhals and how it works: https://github.com/jbatonnet/Rinkhals/wiki/Rinkhals-%E2%80%90-How-does-it-work%3F
 
-
+## Rinkhals installation
 
 Rinkhals uses an overlay system to keep its modifications isolated from the stock firmware. This way it's easier to revert back to stock if needed, or use multiple versions in parrallel.
 
