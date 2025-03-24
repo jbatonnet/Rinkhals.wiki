@@ -86,6 +86,11 @@ response:
 {"id":37,"result":{}}\x03
 ```
 
+### list registered endpoints
+```
+{"method":"list_endpoints","params":{},"id":32}
+```
+
 ## gkapi commands
 
 gkapi communicates in Cloud/LAN mode with the Slicer and/or Cloud using MQTT (see [Reverse Engineering - MQTT](/jbatonnet/Rinkhals/wiki/Reverse-Engineering-‐-MQTT#gkapi--internal-mqtt-server-documentation)).
