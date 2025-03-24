@@ -88,7 +88,7 @@ response:
 
 ## gkapi commands
 
-gkapi communicates in Cloud/LAN mode with the Slicer and/or Cloud using MQTT (see [Reverse Engineering - MQTT](Reverse Engineering - MQTT)).
+gkapi communicates in Cloud/LAN mode with the Slicer and/or Cloud using MQTT (see [Reverse Engineering - MQTT](/jbatonnet/Rinkhals/wiki/Reverse-Engineering-‐-MQTT#gkapi--internal-mqtt-server-documentation)).
 
 K3Sysui, however, connects to gkapi via TCP on port **18086**. The protocol here is almost identical to the one used by the gklib socket. However, some commands are only handled by gkapi. This port also acts as a proxy between gklib and k3sysui.
 
