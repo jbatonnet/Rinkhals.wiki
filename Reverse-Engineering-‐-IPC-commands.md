@@ -4,7 +4,7 @@ gklib, gkapi and k3sysui communicate mainly via UNIX domain sockets and TCP.
 
 ## Trace commands
 
-Intercept gklib IO:
+Intercept gklib IO (can use gkapi or K3SysUi PID instead, or all three together):
 ```
 strace -p <pid-of-gklib> -f -e trace=read,write -e signal=none -y --strings-in-hex=non-ascii-chars -s 1000
 ````
