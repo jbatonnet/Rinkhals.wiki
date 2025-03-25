@@ -1,5 +1,5 @@
 > [!CAUTION]
-> I strongly advise not modifying the stock printer configuration. Rinkhals offers additional protection you don't have while modifying directly your printer configuration. You printer might not work properly or not boot anymore.
+> I strongly advise not modifying the stock printer configuration. Rinkhals offers additional protection you don't have while modifying directly your printer configuration. I **won't offer any support** and **your printer might not work properly or not boot anymore**.
 
 Many users want to change their Klipper printer configuration (the **printer.cfg** file).
 
