@@ -6,7 +6,7 @@ gklib, gkapi and k3sysui communicate mainly via UNIX domain sockets and TCP.
 
 Intercept gklib IO (can use gkapi or K3SysUi PID instead, or all three together):
 ```
-strace -p <pid-of-gklib> -f -e trace=read,write -e signal=none -y --strings-in-hex=non-ascii-chars -s 1000
+strace -z -Y -y -f -e trace=read,write -e signal=none --strings-in-hex=non-ascii-chars -s 1000 -p <pid-of-gklib>
 ````
 
 Intercept socket API:
