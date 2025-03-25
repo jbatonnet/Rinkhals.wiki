@@ -1,3 +1,6 @@
+> [!CAUTION]
+> I strongly advise not modifying the stock printer configuration. Rinkhals offers additional protection you don't have while modifying directly your printer configuration. You printer might not work properly or not boot anymore.
+
 Many users want to change their Klipper printer configuration (the **printer.cfg** file).
 
 Please note that Anycubic and thus Rinkhals use GoKlipper, a Klipper reimplementation of Klipper that does not support the same level of tweaking that you would be able to do with vanilla Klipper.
@@ -8,9 +11,6 @@ And here is a link to stock firmwares you can flash to restore your printer: htt
 
 
 ## Stock firmware configuration
-
-> [!WARNING]
-> I do not advise you modifying the stock printer configuration. Rinkhals offers additional protection you don't have while modifying directly your printer configuration. You printer might not work properly or not boot anymore.
 
 - Configuration location: `/userdata/app/gk/printer.cfg`
 - To modify it, you'll need SSH / ADB access and modify it. Reboot the printer to see the results.
