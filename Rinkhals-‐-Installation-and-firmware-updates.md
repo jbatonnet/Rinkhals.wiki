@@ -35,7 +35,7 @@ You can sideload those .swu files this way:
 There are a number of issues with stock firmware 3.1.4 on the Kobra 2 Pro. You will need to downgrade to firmware 3.1.2.3 in order to install Rinkhals.
 
 Follow those steps to downgrade to 3.1.2.3:
-- Download firmware from here: https://1drv.ms/f/s!Ag-0E4JXrqAlwbwl1zK9Le15gYv0sA?e=v2YMPT
+- Download firmware from here: https://rinkhals.meowcat285.com
 - Format a USB drive as FAT32
 - Create a directory named **update**
 - Rename **K2P_3.1.2.3.swu** to **update.swu**
