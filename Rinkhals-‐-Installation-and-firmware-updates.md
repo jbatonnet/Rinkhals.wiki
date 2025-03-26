@@ -16,7 +16,7 @@ You can sideload those .swu files this way:
 
 ## Stock firmware installation
 
-- Download the stock firmwares you want to install from this share: https://1drv.ms/f/s!Ag-0E4JXrqAlwbwl1zK9Le15gYv0sA?e=v2YMPT
+- Download the stock firmwares you want to install from this share: https://rinkhals.meowcat285.com
 - Follow the installation steps above
 - After a couple of minutes, you will hear 2 beeps and the printer will reboot with your chosen firmware
 
