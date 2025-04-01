@@ -196,13 +196,13 @@ $ sudo ./upgrade_tool wl 0x00080e40 0x00100000 output/userdata.img
 
 I uploaded a copy of working partitions to ease the recovery process. It uses 2.3.5.3 firmware and I deleted / changed all the device-specific keys, you will need to provide/restore yours in the files listed below (in the userdata and useremain partitions).
 
-Link to partition backup: https://1drv.ms/f/s!Ag-0E4JXrqAlwbwtxJkvEgvxqJbI4Q?e=vYBveG
+Link to partition backup: https://rinkhals.meowcat285.com
 
 ### `userdata` partition
 
 I managed to recover form a deletion of everything in the **userdata** partition. This one contains all the startup scripts for your printer to boot and to start Klipper, the UI, everything.
 
-I took the last official update package (2.3.5.3 at the time of writing, it's available from here: https://1drv.ms/f/s!Ag-0E4JXrqAlwbwl1zK9Le15gYv0sA?e=0gnkI7).
+I took the last official update package (2.3.5.3 at the time of writing, it's available from here: https://rinkhals.meowcat285.com).
 
 - Unzip the .swu file with this password `U2FsdGVkX19deTfqpXHZnB5GeyQ/dtlbHjkUnwgCi+w=`
 - Extract the **setup.tar.gz** file
