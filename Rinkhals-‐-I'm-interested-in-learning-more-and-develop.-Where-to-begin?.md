@@ -2,17 +2,16 @@ Here are some aggregated answer I gave on Discord. If you want to now more, join
 
 ## Questions and Answers
 
-> I find this very interesting.  What if I want learn more? Klipper etc. I need to learn Python?
+
+### What if I want learn more? Klipper etc. I need to learn Python?
 
 For Rinkhals itself you don't need Klipper, you'll need Linux in general (filesystem, shell scripts, ...), Docker for easy setup, Python for Moonraker, the UI and other tools
 Depends on what you're interested in!
 
 For Klipper you have two parts, Klippy in Python on the SBC / or GoKlipper in Go for Anycubic, and Klipper for the MCU in C / C++
 
-<br />
-<br />
 
-> What would you recommend as topics for this kind of firmware structure? Or what topics / documentation would help understand how you built Rinkhals to work along side the stock firmware so well?
+### What would you recommend as topics for this kind of firmware structure? Or what topics / documentation would help understand how you built Rinkhals to work along side the stock firmware so well?
 
 I'd say the basics of this project is a good understanding of the basics of Linux.
 It's not only about pure dev, but about putting scripts and configuration together to build the system.
