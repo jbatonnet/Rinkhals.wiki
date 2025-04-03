@@ -11,7 +11,7 @@ For Klipper you have two parts, Klippy in Python on the SBC / or GoKlipper in Go
 <br />
 <br />
 
-> What would you recommend as topics for this kind of firmware structure? Or  what topics / documentation would help undestand how you built "Rinkals" to work along side the stock firmware so well? ( I have started looking into the k3 stock firmware, maybe the klipper3d site...and go klipper though its been a sad attempt to find much on this specifically?)
+> What would you recommend as topics for this kind of firmware structure? Or what topics / documentation would help understand how you built Rinkhals to work along side the stock firmware so well?
 
 I'd say the basics of this project is a good understanding of the basics of Linux.
 It's not only about pure dev, but about putting scripts and configuration together to build the system.
