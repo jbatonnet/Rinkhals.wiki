@@ -6,6 +6,7 @@ Here are some aggregated answer I gave on Discord. If you want to now more, join
 
 For Rinkhals itself you don't need Klipper, you'll need Linux in general (filesystem, shell scripts, ...), Docker for easy setup, Python for Moonraker, the UI and other tools
 Depends on what you're interested in!
+
 For Klipper you have two parts, Klippy in Python on the SBC / or GoKlipper in Go for Anycubic, and Klipper for the MCU in C / C++
 
 <br />
