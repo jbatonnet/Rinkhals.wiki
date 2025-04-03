@@ -1,5 +1,8 @@
 Here are some aggregated answer I gave on Discord. If you want to now more, join the server and ask me!
 
+Also, have a look at the other pages in the wiki, such as https://github.com/jbatonnet/Rinkhals/wiki/Reverse-Engineering-%E2%80%90-File-structure#kobra-startup-sequence
+
+
 ## Questions and Answers
 
 
