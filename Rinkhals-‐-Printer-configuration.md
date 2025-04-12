@@ -36,12 +36,16 @@ The third one will be able to be used for user customizations. This is the only 
 
 - A file `/useremain/home/rinkhals/printer_data/printer.generated.cfg` will be generated at every Rinkhals startup, combining the files listed above to create a single file for GoKlipper.
 
-- Please note that files in `/useremain/rinkhals/<VERSION>` will get updated with each Rinkhals versions, whereas files in `/useremain/home/rinkhals` will be kept, making user customizations persistent accross versions.
+- Please note that files in `/useremain/rinkhals/<VERSION>` will get updated with each Rinkhals versions, whereas files in `/useremain/home/rinkhals` will be kept, making user customizations persistent across versions.
 
 
 ## I got 11407 or my printer doesn't boot anymore
 
 First read all the warnings everywhere, and the information above provide ways to restore your printer.
+
+Error 11407 is GoKlipper not being able to start on your printer. There are two main reasons for this issue to appear:
+- The printer configuration file (**printer.cfg** or **printer.custom.cfg**) was modified. In this case, you need to restore it to a working state either by undoing your change or by restoring the default. 
+- A second bed mesh was saved (**printer_mutable.cfg**) and GoKlipper only support one default mesh. In this case, your need to either remove the second mesh and leave the default one or delete the printer_mutable.cfg file to restore the default configuration. Please note that last versions of Rinkhals try to prevent this case from happening.
 
 Now here are some additional tools I built in Rinkhals to help those situations:
 - If Rinkhals doesn't start properly, it will disable itself. Next reboot you'll be back to stock firmware.
@@ -51,7 +55,7 @@ Now here are some additional tools I built in Rinkhals to help those situations:
 - I provide multiple SWU tools to get SSH, restore the config and more: https://github.com/jbatonnet/Rinkhals/actions/workflows/build-swu-tools.yml
 
 So with all that you're left with some solutions:
-- When Rinkhals is disabled, it still starts ADB as a backup access. You could use it to connect to PRINTER_IP:5555, get a shell and modify your **printer.custom.cfg**
+- When Rinkhals is disabled, it still starts ADB as a backup access. You could use it to connect to PRINTER_IP:5555, get a shell and modify your **printer.custom.cfg** and/or **printer_mutable.cfg**
 - You can use the SSH SWU tool at all times to get SSH access and change your config
 - If you want to iterate over printer config changes, you can have a USB drive with 2 files at the root:
     - **printer.custom.cfg**: it will replace the one on your printer during startup, this way you can easily modify it
