@@ -3,7 +3,7 @@
 
 Many users want to change their Klipper printer configuration (the **printer.cfg** file).
 
-Please note that Anycubic and thus Rinkhals use GoKlipper, a Klipper reimplementation of Klipper that does not support the same level of tweaking that you would be able to do with vanilla Klipper.
+Please note that Anycubic and thus Rinkhals use GoKlipper, a Go reimplementation of Klipper that does not support the same level of tweaking that you would be able to do with vanilla Klipper.
 If you modify the **printer.cfg**, your printer might not boot properly or show error 11407 (meaning GoKlipper could not start, usually because of a broken configuration).
 
 Before starting, here is a link to known stock printer configurations: https://github.com/jbatonnet/Rinkhals/tree/master/files/3-rinkhals/home/rinkhals/printer_data/config
