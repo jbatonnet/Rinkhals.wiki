@@ -10,3 +10,8 @@ Rinkhals uses mjpg-streamer by default (available as an app). When the app is st
 ### I cannot see my camera in OctoApp / Mainsail / Fluidd
 
 First, make sure the mjpg-streamer app is enabled as described above. Then you will need to add your camera in Mainsail or Fluidd for it to be available in other apps. Default settings will work.
+
+### How to make Spoolman work?
+
+Follow this guide: https://github.com/utkabobr/DuckPro-Kobra3/issues/54#issuecomment-2540040852
+The code modifications are already in Rinkhals.
