@@ -7,7 +7,7 @@ Please note that Anycubic and thus Rinkhals use GoKlipper, a Go reimplementation
 If you modify the **printer.cfg**, your printer might not boot properly or show error 11407 (meaning GoKlipper could not start, usually because of a broken configuration).
 
 Before starting, here is a link to known stock printer configurations: https://github.com/jbatonnet/Rinkhals/tree/master/files/3-rinkhals/home/rinkhals/printer_data/config
-And here is a link to stock firmwares you can flash to restore your printer: https://1drv.ms/f/s!Ag-0E4JXrqAlwbwl1zK9Le15gYv0sA?e=v2YMPT
+And here is a link to stock firmwares you can flash to restore your printer: https://rinkhals.meowcat285.com/
 
 
 ## Stock firmware configuration
