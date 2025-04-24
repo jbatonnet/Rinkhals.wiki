@@ -47,6 +47,16 @@ Follow those steps to downgrade to 3.1.2.3:
 - Then follow the Rinkhals installation steps listed above
 
 
+## How to deal with Anycubic firmware updates
+
+> [!WARNING]
+> First, make sure the latest version of Rinkhals supports the new firmware you want to install. If it's not supported, don't create issues or ask for ETAs as there are good chances I'm already working on it. If you want more information, you can join the Discord server on the home page and participate in testing.
+
+For now, it's important to apply the official Anycubic update first, and then apply a compatible Rinkhals version.
+In the future, Rinkhals might be able to directly apply system update and/or survive official updates.
+See the following section for more information.
+
+
 ## How does Rinkhals work with official updates (stock OTA)?
 
 When you install an official update, Rinkhals startup files will be overwritten and thus Rinkhals won't boot anymore.
