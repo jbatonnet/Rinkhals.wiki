@@ -1,1 +1,1 @@
-TODO
+Moved to https://thedju.notion.site/How-does-Rinkhals-work-1e145e4b6fd880159e9ae91900f8767e
