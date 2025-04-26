@@ -1,1 +1,1 @@
-Moved to https://thedju.notion.site/Contribute-in-development-1e145e4b6fd880c2ad66feffeb51d842
+Moved to https://thedju.notion.site/Contribute-to-development-1e145e4b6fd880c2ad66feffeb51d842
