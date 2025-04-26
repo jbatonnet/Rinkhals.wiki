@@ -1,1 +1,1 @@
-Moved to https://www.notion.so/thedju/Binary-patching-1e145e4b6fd88067a6b0f0b4869a2c39
+Moved to https://thedju.notion.site/Binary-patching-1e145e4b6fd88067a6b0f0b4869a2c39
