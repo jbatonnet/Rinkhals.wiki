@@ -1,1 +1,1 @@
-Welcome to the Rinkhals wiki!
+Rinkhals Wiki now lives here: https://thedju.notion.site/Rinkhals-Wiki-1e145e4b6fd880409ccbf6a018fa3668
