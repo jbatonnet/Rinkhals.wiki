@@ -1,1 +1,1 @@
-Rinkhals Wiki now lives here: https://thedju.notion.site/Rinkhals-Wiki-1e145e4b6fd880409ccbf6a018fa3668
+Rinkhals Wiki now lives over there on Notion: https://thedju.notion.site/Rinkhals-Wiki-1e145e4b6fd880409ccbf6a018fa3668
